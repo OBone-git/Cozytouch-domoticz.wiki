@@ -5,7 +5,7 @@ This script support these classes :
 AtlanticPassAPCZoneControlMainComponent = Central element PAC
 AtlanticPassAPCZoneControlZoneComponent = PAC zone
 
-Bridge Cozytouch (as PodMiniComponent)
+**Mandatory : Bridge Cozytouch **(as PodMiniComponent)
 
 **1. Thermodynamic heating device**
 * Class : AtlanticDomesticHotWaterProductionV3IOComponent  
