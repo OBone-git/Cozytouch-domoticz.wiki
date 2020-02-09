@@ -23,3 +23,4 @@ Mandatory : Bridge Cozytouch
 In progress :
 - Atlantic Solius WiFi 
 - Atlantic Vertigo Wi-Fi boiler
+- Atlantic Agilia
